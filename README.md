@@ -76,8 +76,9 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | Platform | Minimum Version | Architecture | Status |
 |----------|------------------|---------------|--------|
 | Windows | Windows 10 (1809+) | x64 | ✅ Fully supported |
-| macOS | — | — | ❌ No longer supported (as of v1.1.0) |
-| Linux | — | — | ❌ No longer supported (as of v1.1.0) |
+| Phones | — | — | — |
+| Tablet | — | — | — |
+
 
 > Older Windows versions may still work but are untested and unsupported. If you run into issues on an unlisted version, please open an issue with your OS details.
 
