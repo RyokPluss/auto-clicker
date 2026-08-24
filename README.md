@@ -122,5 +122,4 @@ This project is proprietary software — see the [LICENSE](LICENSE) file for ful
 
 ## Disclaimer
 
-> [!WARNING]
 > Automated clicking tools may violate the Terms of Service (ToS) of certain third-party games, online services, or enterprise platforms. Use this application responsibly and at your own discretion.
