@@ -73,7 +73,8 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | 1.2.0 | Short-term | 📝 Planned | Windows | — | — | — |
 
 **Status Legend:**  
-✅ ** Current**  • ⚫ **Legacy**  (critical fixes only) • 🟡 **End of Support**  (no longer supported) • 🔴 **End of Life** (deprecated)
+✅ Current • ⚫ Legacy (critical fixes only) • 🟡 End of Support (no longer supported) • 🔴 End of Life (deprecated)
+
 ---
 
 ## Supported Platforms & Versions
