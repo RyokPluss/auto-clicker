@@ -72,9 +72,10 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | 1.1.0 | Short-term  | ✅ Current | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
 | 1.2.0 | Short-term | 📝 Planned | Windows | — | — | — |
 
-**Legend:** ✅ Current • ⚫ Legacy (critical fixes only) • 🟡 End of Support (no longer supported) • 🔴 End of Life (deprecated)
+**Status Legend:**  
+✅ **Current** (Active support) • ⚫ **Legacy** (Critical security patches only) • 🟡 **End of Support** • 🔴 **End of Life**
 
-> Auto-updates were removed as of v1.1.0. If a release ships with a serious issue, an advisory will be posted on the Releases page — please check back periodically.
+---
 
 ## Supported Platforms & Versions
 
