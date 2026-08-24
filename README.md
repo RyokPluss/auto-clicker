@@ -60,7 +60,7 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 - 🚫 Removed the auto-update system (see note below)
 
 > [!NOTE]
-> **Auto-update system removed:** Starting with v1.1.0, automatic update checks have been deprecated. Please monitor the [Releases](../../releases) page for future updates.
+> Auto-updates were removed as of v1.1.0. If a release ships with a serious issue, an advisory will be posted on the Releases page — please check back periodically.
 
 ---
 
