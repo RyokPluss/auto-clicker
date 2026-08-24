@@ -122,4 +122,5 @@ This project is proprietary software — see the [LICENSE](LICENSE) file for ful
 
 ## Disclaimer
 
-Auto-clicking may violate the terms of service of some games, applications, or platforms. Use responsibly and at your own risk.
+> [!WARNING]
+> Automated clicking tools may violate the Terms of Service (ToS) of certain third-party games, online services, or enterprise platforms. Use this application responsibly and at your own discretion.
