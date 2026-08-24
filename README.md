@@ -1,120 +1,135 @@
 <p align="center">
-  <img src="assets/icons/icon.png" width="96" alt="Auto Clicker icon">
+  <img src="assets/icons/icon.png" width="96" alt="Auto Clicker Logo">
 </p>
 
 <h1 align="center">Auto Clicker</h1>
 
 <p align="center">
-  A lightweight, high-performance auto-clicking utility for Windows.
+  <strong>A lightweight, high-performance auto-clicking utility built natively for Windows.</strong>
 </p>
 
 <p align="center">
-  <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
-  <img alt="release" src="https://img.shields.io/badge/release-v1.1.0-blue">
-  <img alt="build" src="https://img.shields.io/badge/build-passing-brightgreen">
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
+  <a href="#supported-platforms--versions"><img alt="Platform" src="https://img.shields.io/badge/Platform-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="#release--support-lifecycle"><img alt="Version" src="https://img.shields.io/badge/Release-v1.1.0-blue?style=for-the-badge"></a>
+  <a href="#"><img alt="Build Status" src="https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge"></a>
+  <a href="#license"><img alt="License" src="https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge"></a>
 </p>
 
 ---
 
 ## Overview
 
-**Auto Clicker** is a small desktop app for automating mouse clicks with precise timing. It runs natively on Windows, with a clean, simple interface built for repetitive-click use cases — testing, gaming, form filling, or any workflow where you need clicks fired on a schedule instead of by hand.
+**Auto Clicker** is a streamlined desktop application engineered for high-precision mouse automation. Optimized exclusively for Windows, it features a minimalist interface designed to handle repetitive clicking workloads—whether for software testing, gaming automation, form filling, or high-frequency scheduling.
 
-It ships as a ready-to-run app, with a global hotkey to start and stop it from anywhere and a system tray presence so it stays out of your way.
+Ships as a portable, standalone application featuring global hotkey interception and system tray integration to stay completely out of your workflow.
+
+---
 
 ## Features
 
-- 🖱️ **Configurable click loop** — set interval (hours/minutes/seconds/milliseconds), mouse button (left/right/middle), and single or double click
-- 🔁 **Flexible repeat modes** — click a fixed number of times or run until stopped
-- 🎯 **Fixed or current position clicking** — click wherever the cursor is, or lock to a screen coordinate you pick visually
-- ⌨️ **Global hotkey toggle** — start/stop clicking from any window with a customizable hotkey (default `F6`)
-- 🧰 **System tray support** — minimize to tray or taskbar, with your preference remembered
-- ⚙️ **Persistent settings** — all click parameters and preferences are saved between sessions
-- 🪶 **Ultra-light footprint** — near-zero CPU and memory usage while running
-- ⚡ **Faster click and response speed** — tighter, more responsive click execution than earlier versions
-- 🧪 **Reliability tested** — core click logic and settings behavior are covered by an internal test suite
+- 🖱️ **Granular Control** — Configure click intervals down to milliseconds, select mouse buttons (Left, Right, Middle), and toggle single or double-click modes.
+- 🔁 **Flexible Repeat Options** — Execute a precise click counter or run continuously until manually stopped.
+- 🎯 **Targeting Modes** — Click dynamically at your active cursor location or freeze coordinates to a fixed screen location.
+- ⌨️ **Global Hotkey Support** — Instant start/stop toggle from any window using customizable hotkeys (Default: `F6`).
+- 🧰 **System Tray Native** — Minimize cleanly to the Windows system tray or taskbar with persistent state memory.
+- ⚙️ **Persistent Configurations** — Automatically preserves your preferences and click intervals across sessions.
+- 🪶 **Minimal Resource Footprint** — Optimized to consume near-zero CPU and RAM while actively running.
+- ⚡ **Enhanced Engine Speed** — Optimized event loops deliver tighter, sub-millisecond response timing over previous versions.
 
-## At a Glance
+---
 
-| | |
-|---|---|
-| 🪶 **Lightweight** | ~34 MB — no background services beyond the app itself |
-| ⚡ **Sub-millisecond accuracy** | Precision timing keeps click intervals tight even at high frequency |
-| 🚀 **2x faster response** | Doubled click and input response speed over v1.0.0 |
-| 🔋 **Near-zero resource usage** | Minimal CPU and memory footprint, even during long sessions |
-| 🔐 **Signed & verified releases** | Every release is signed to protect against tampering |
+## Performance At a Glance
 
-![Auto Clicker screenshot](Screenshot%202026-08-20%20232134.png)
+| Feature | Metric / Details |
+| :--- | :--- |
+| **Executable Size** | ~34 MB (Standalone — no background dependencies) |
+| **Precision Timing** | Sub-millisecond accuracy for high-frequency automation |
+| **Engine Speed** | 2x lower input latency compared to v1.0.0 |
+| **System Overhead** | Near-zero CPU & Memory utilization at idle and during execution |
+| **Security** | Digitally signed releases for integrity verification |
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="Screenshot%202026-08-20%20232134.png" alt="Auto Clicker Screenshot" width="700">
+</p>
+
+---
 
 ## What's New in v1.1.0
 
-- 🛠️ Fixed random crashes and cases where the app would appear to freeze without a clear cause
-- 🎨 Refined the UI/UX for a smoother overall experience
-- 💻 **Windows-only going forward** — macOS and Linux support has been dropped
-- 📦 Reduced app size from 39 MB to 34 MB, with further reductions planned
-- 🔋 Significantly lowered CPU and memory usage (near-zero at idle)
-- ⚡ Doubled click speed and input response time
-- 🚫 Removed the auto-update system (see note below)
+> [!NOTE]
+> **Auto-update system removed:** Starting with v1.1.0, automatic update checks have been deprecated. Please monitor the [Releases](../../releases) page for future updates.
 
-> **Note:** Auto-updates have been removed as of this release. Check the [Releases](../../releases) page manually for future versions.
+- 🛠️ **Stability Fixes:** Resolved sporadic application hangs and thread deadlocks.
+- 🎨 **UI Refresh:** Cleaned up control layouts and visual padding.
+- 💻 **Platform Focus:** Specialized exclusively for Windows (macOS & Linux support deprecated).
+- 📦 **Binary Reduction:** Reduced overall package footprint from 39 MB down to 34 MB.
+- ⚡ **Engine Optimizations:** Doubled click throughput and input polling response times.
+
+---
 
 ## Release & Support Lifecycle
 
-| Version | Series  | Status | Platforms | Notes | Released | Support Ends |
-|---------|---------|--------|-----------|-------|----------|---------------|
-| 1.0.0 | Short-term  | ⚫ Legacy | Windows, macOS, Linux | Initial public release | 2026-08-02 | 2026-09-03 |
-| 1.1.0 | Short-term  | ✅ Current | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
-| 1.2.0 | Short-term | 📝 Planned | Windows | — | — | — |
+| Version | Series | Status | Supported Platforms | Notes | Release Date | End of Support |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1.0.0** | Short-Term | ⚫ Legacy | Windows, macOS, Linux | Initial public release | 2026-08-02 | 2026-09-03 |
+| **1.1.0** | Short-Term | ✅ Current | Windows | Latest stable build | 2026-08-21 | 2026-09-23 |
+| **1.2.0** | Short-Term | 📝 Planned | Windows | Planned maintenance update | — | — |
 
-**Legend:** ✅ Current • ⚫ Legacy (critical fixes only) • 🟡 End of Support (no longer supported) • 🔴 End of Life (deprecated)
+**Status Legend:**  
+✅ **Current** (Active support) • ⚫ **Legacy** (Critical security patches only) • 🟡 **End of Support** • 🔴 **End of Life**
 
-> Auto-updates were removed as of v1.1.0. If a release ships with a serious issue, an advisory will be posted on the Releases page — please check back periodically.
+---
 
-## Supported Platforms & Versions
+## Supported Platforms
 
-| Platform | Minimum Version | Architecture | Status |
-|----------|------------------|---------------|--------|
-| Windows | Windows 10 (1809+) | x64 | ✅ Fully supported |
-| Phones | — | — | — |
-| Tablet | — | — | — |
+| Platform | Minimum Requirement | Architecture | Status |
+| :--- | :--- | :--- | :--- |
+| **Windows** | Windows 10 (Build 1809+) | x64 | ✅ Fully Supported |
+| **macOS / Linux** | — | — | ❌ Deprecated as of v1.1.0 |
+| **Mobile / Tablet** | — | — | ❌ Not Supported |
 
+---
 
-> Older Windows versions may still work but are untested and unsupported. If you run into issues on an unlisted version, please open an issue with your OS details.
+## Quick Start Guide
 
-## Getting Started
+### 1. Installation
 
-### Download
+1. Download the latest release executable from the [Releases](../../releases) section.
+2. Launch the `.exe` file directly. No setup wizard or external software runtime is required.
 
-Grab the latest release from the [Releases](../../releases) page and run the Windows installer/executable.
+### 2. Basic Operation
 
-No additional setup, runtimes, or dependencies are required — just download and launch.
+1. **Configure Parameters:** Set your target interval (Hours / Minutes / Seconds / Milliseconds) and click type.
+2. **Select Position:** Choose **Current Cursor** or click **Pick Location** to lock specific screen coordinates.
+3. **Execute:** Press **`F6`** (or click **Start**) to initiate clicking. Press **`F6`** again to halt.
+4. **Minimize:** Send the application to the System Tray to maintain background operation.
 
-Since auto-updates have been removed, check the Releases page periodically for new versions.
+---
 
-### Usage
+## Tech Stack
 
-1. Launch the app.
-2. Set your desired interval, mouse button, click type, and repeat mode.
-3. Choose **current position** or pick a **fixed position** on screen.
-4. Press **Start** (or your configured hotkey — default `F6`) to begin clicking, and press it again to stop.
-5. Minimize to the tray or taskbar to keep it running in the background.
+* **Language:** [Python 3.11+](https://www.python.org/)
+* **GUI Framework:** [PyQt6](https://pypi.org/project/PyQt6/)
 
-## Built With
+---
 
-- [Python](https://www.python.org/)
-- [PyQt6](https://pypi.org/project/PyQt6/)
+## Issues & Support
 
-## Feedback & Issues
+If you encounter bugs, unexpected behavior, or platform-specific edge cases:
+1. Navigate to the [Issues](../../issues) tab.
+2. Provide a brief description of the issue along with your exact Windows build version.
 
-Found a bug or have a feature request? Please [open an issue](../../issues) describing what happened, your OS, and the app version.
+---
 
-## License
+## License & Legal Disclaimer
 
-This project is proprietary software — see the [LICENSE](LICENSE) file for full terms.
+### License
+This application is released under a **Proprietary License**. You are permitted to download and use this application for personal or commercial purposes. You may **not** reverse engineer, modify, redistribute, or re-license this software without express written permission from the maintainers.
 
-**In short:** you may download and use the app, but you may **not** modify it, claim ownership of it, or redistribute it as your own without prior written permission from the publisher.
-
-## Disclaimer
-
-Auto-clicking may violate the terms of service of some games, applications, or platforms. Use responsibly and at your own risk.
+### Disclaimer
+> [!WARNING]
+> Automated clicking tools may violate the Terms of Service (ToS) of certain third-party games, online services, or enterprise platforms. Use this application responsibly and at your own discretion.
