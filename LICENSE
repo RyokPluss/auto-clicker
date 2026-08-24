@@ -1,7 +1,6 @@
-Auto Clicker
-Copyright (c) 2026 ToshiroSky. All rights reserved.
+AUTO CLICKER — PROPRIETARY SOFTWARE LICENSE
 
-PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 ToshiroSky. All rights reserved.
 
 This Proprietary Software License Agreement ("Agreement") governs your
 use of the software known as "Auto Clicker," including its source code,
@@ -76,9 +75,10 @@ use the Software.
 
 7. THIRD-PARTY COMPONENTS
    The Software may include third-party libraries or components
-   subject to their own license terms. Such components are governed by
-   their respective licenses, which take precedence over this
-   Agreement solely with respect to those components.
+   subject to their own license terms (for example, Python and
+   PyQt6). Such components are governed by their respective licenses,
+   which take precedence over this Agreement solely with respect to
+   those components.
 
 8. NO WARRANTY
    THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT
@@ -144,6 +144,10 @@ use the Software.
 17. REQUESTING PERMISSION
     Requests for permission to modify, redistribute, or otherwise use
     the Software beyond what is permitted above, as well as any
-    licensing inquiries, should be directed to the Publisher.
+    licensing inquiries, should be directed to the Publisher through
+    the project's official distribution channel (e.g., the repository
+    hosting this Software).
 
-All rights for owner (Ryok) ToshiroSky.
+---
+Publisher: ToshiroSky
+All rights reserved.
