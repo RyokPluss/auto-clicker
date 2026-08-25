@@ -47,7 +47,7 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | 🔋 **Near-zero resource usage** | Minimal CPU and memory footprint, even during long sessions |
 | 🔐 **Signed & verified releases** | Every release is signed to protect against tampering |
 
-![Auto Clicker screenshot](Screenshot%202026-08-20%20232134.png)
+![Auto Clicker screenshot](Screenshot%202026-08-25%20185957.png)
 
 ## What's New in v1.2.0
 
