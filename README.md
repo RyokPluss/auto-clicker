@@ -1,19 +1,17 @@
-<p align="center">
+<div align="center">
   <img src="assets/icons/icon.png" width="96" alt="Auto Clicker icon">
-</p>
 
-<h1 align="center">Auto Clicker</h1>
+# AutoClicker
 
-<p align="center">
-  A lightweight, high-performance auto-clicking utility for Windows.
-</p>
+### v1.2.0
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
-  <img alt="release" src="https://img.shields.io/badge/release-v1.1.0-blue">
+  <img alt="release" src="https://img.shields.io/badge/release-v1.2.0-green">
   <img alt="build" src="https://img.shields.io/badge/build-passing-brightgreen">
   <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
 </p>
+</div>
 
 ---
 
@@ -31,8 +29,10 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 - ⌨️ **Global hotkey toggle** — start/stop clicking from any window with a customizable hotkey (default `F6`)
 - 🧰 **System tray support** — minimize to tray or taskbar, with your preference remembered
 - ⚙️ **Persistent settings** — all click parameters and preferences are saved between sessions
+- 🎬 **Record & Playback** — record a sequence of actions and replay them with precise accuracy
 - 🪶 **Ultra-light footprint** — near-zero CPU and memory usage while running
 - ⚡ **Faster click and response speed** — tighter, more responsive click execution than earlier versions
+- 🔒 **Hardened security & privacy controls** — strengthened protocols for better data protection
 - 🧪 **Reliability tested** — core click logic and settings behavior are covered by an internal test suite
 
 ---
@@ -49,18 +49,18 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 
 ![Auto Clicker screenshot](Screenshot%202026-08-20%20232134.png)
 
-## What's New in v1.1.0
+## What's New in v1.2.0
 
-- 🛠️ Fixed random crashes and cases where the app would appear to freeze without a clear cause
-- 🎨 Refined the UI/UX for a smoother overall experience
-- 💻 **Windows-only going forward** — macOS and Linux support has been dropped
-- 📦 Reduced app size from 39 MB to 34 MB, with further reductions planned
-- 🔋 Significantly lowered CPU and memory usage (near-zero at idle)
-- ⚡ Doubled click speed and input response time
-- 🚫 Removed the auto-update system (see note below)
+| | |
+|---|---|
+| 🎨 **Refreshed UI** | A cleaner, more intuitive interface for a smoother experience. |
+| 🐛 **Stability Improvements** | Resolved known bugs and improved overall performance. |
+| 🔒 **Security & Privacy** | Strengthened security protocols and refined privacy controls. |
+| 🎬 **Record & Playback** | Now officially available — record your actions and replay them with precise accuracy. |
+| ✨ **General Improvements** | Various refinements and polish across the app. |
 
 > [!NOTE]
-> Auto-updates were removed as of v1.1.0. If a release ships with a serious issue, an advisory will be posted on the Releases page — please check back periodically.
+> The current interface and configuration will remain stable through the **v2.x** series. Starting with **v3.0**, AutoClicker moves to a redesigned experience with integrated AI features.
 
 ---
 
@@ -69,8 +69,8 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | Version | Series  | Status | Platforms | Notes | Released | Support Ends |
 |---------|---------|--------|-----------|-------|----------|---------------|
 | 1.0.0 | Short-term  | ⚫ Legacy | Windows, macOS, Linux | Initial public release | 2026-08-02 | 2026-09-03 |
-| 1.1.0 | Short-term  | ✅ Current | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
-| 1.2.0 | Short-term | 📝 Planned | Windows | — | — | — |
+| 1.1.0 | Short-term  | ⚫ Legacy | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
+| 1.2.0 | Short-term | ✅ Current | Windows | [Releases](../../releases) | 2026-08-25 | — |
 
 **Status Legend:**  
 ✅ Current • ⚫ Legacy (critical fixes only) • 🟡 End of Support (no longer supported) • 🔴 End of Life (deprecated)
@@ -84,7 +84,6 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | Windows | Windows 10 (1809+) | x64 | ✅ Fully supported |
 | Phones | — | — | — |
 | Tablet | — | — | — |
-
 
 > Older Windows versions may still work but are untested and unsupported. If you run into issues on an unlisted version, please open an issue with your OS details.
 
@@ -104,7 +103,8 @@ Since auto-updates have been removed, check the Releases page periodically for n
 2. Set your desired interval, mouse button, click type, and repeat mode.
 3. Choose **current position** or pick a **fixed position** on screen.
 4. Press **Start** (or your configured hotkey — default `F6`) to begin clicking, and press it again to stop.
-5. Minimize to the tray or taskbar to keep it running in the background.
+5. Use **Record & Playback** to capture a sequence of actions and replay them on demand.
+6. Minimize to the tray or taskbar to keep it running in the background.
 
 ## Built With
 
