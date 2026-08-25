@@ -71,6 +71,7 @@ It ships as a ready-to-run app, with a global hotkey to start and stop it from a
 | 1.0.0 | Short-term  | ⚫ Legacy | Windows, macOS, Linux | Initial public release | 2026-08-02 | 2026-09-03 |
 | 1.1.0 | Short-term  | ⚫ Legacy | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
 | 1.2.0 | Short-term | ✅ Current | Windows | [Releases](../../releases) | 2026-08-25 | — |
+| 2.0.0 | LTS | 🛠️Planned | Windows | — | — | — |
 
 **Status Legend:**  
 ✅ Current • ⚫ Legacy (critical fixes only) • 🟡 End of Support (no longer supported) • 🔴 End of Life (deprecated)
