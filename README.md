@@ -11,7 +11,7 @@
     <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
   </p>
 
-  <img src="./autoclicker-banner.png" alt="AutoClicker banner" width="720">
+  <img src="./assets/desgins/autoclicker-banner-2.png" alt="AutoClicker banner" width="720">
 </div>
 
 <br>
