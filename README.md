@@ -4,12 +4,11 @@
   <h1>AutoClicker</h1>
   <p><b>Precision click automation for Windows — set it, forget it, let it click.</b></p>
 
-  <p>
-    <img alt="platform" src="https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white">
-    <img alt="release" src="https://img.shields.io/badge/release-v1.2.0-6C63FF?style=for-the-badge">
-    <img alt="build" src="https://img.shields.io/badge/build-passing-2EA043?style=for-the-badge&logo=githubactions&logoColor=white">
-    <img alt="license" src="https://img.shields.io/badge/license-Proprietary-E5484D?style=for-the-badge">
-  </p>
+<p align="center">
+  <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
+  <img alt="release" src="https://img.shields.io/badge/release-v1.2.0-green">
+  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-red">
+</p>
 
   <br>
 
