@@ -73,14 +73,9 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 <br>
 
-## Release & Support Lifecycle
-
-| Version | Series | Status | Platforms | Notes | Released | Support Ends |
-|---|---|:---:|---|---|---|---|
-| 1.0.0 | Short-term | ⚫ Legacy | Windows, macOS, Linux | Initial public release | 2026-08-02 | 2026-09-03 |
-| 1.1.0 | Short-term | ⚫ Legacy | Windows | [Releases](../../releases) | 2026-08-21 | 2026-09-23 |
-| 1.2.0 | Short-term | ✅ Current | Windows | [Releases](../../releases) | 2026-08-25 | 2026-10-14 |
-| 2.0.0 | LTS | 🛠️ Planned | Windows | Will be open source | — | — |
+<div align="center">
+  <img src="./assets/desgins/autoclicker-table.png" alt="AutoClicker screenshot" width="640">
+</div>
 
 **Status legend:** ✅ Current · ⚫ Legacy (critical fixes only) · 🟡 End of Support · 🔴 End of Life
 
