@@ -53,7 +53,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 | 🔐 Signed & verified releases | Every release is signed to protect against tampering |
 
 <div align="center">
-  <img src="assets/screenshots/Screenshot 2026-08-25 185957.png" alt="AutoClicker screenshot" width="640">
+  <img src="./autoclicker-banner-2.png" alt="AutoClicker screenshot" width="640">
 </div>
 
 <br>
