@@ -67,7 +67,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 <div align="center">
   <br>
-  <img src="./assets/screenshots/Screenshot%202026-08-25%20185957.png" alt="AutoClicker screenshot" width="680" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);">
+  <img src="./assets/desgins/autoclicker-preview.png" alt="AutoClicker screenshot" width="680" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);">
 </div>
 
 <br>
