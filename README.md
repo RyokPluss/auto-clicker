@@ -75,11 +75,11 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 | Update | Details |
 |---|---|
-| 🎨 Refreshed UI | A cleaner, more intuitive interface for a smoother experience |
-| 🐛 Stability improvements | Resolved known bugs and improved overall performance |
-| 🔒 Security & privacy | Strengthened security protocols and refined privacy controls |
-| 🎬 Record & Playback | Now officially available — record actions and replay them precisely |
-| ✨ General improvements | Various refinements and polish across the app |
+| ⚡ **Faster Record & Playback** | Fixed the slowness issue — record & playback now runs smoothly and with full precision. |
+| 🛠️ **Core Fixes** | Resolved bugs in the core files that were occasionally causing random slowdowns and crashes. |
+| 🏗️ **Infrastructure Overhaul** | Improved and restructured the app's underlying infrastructure. |
+| 📦 **Smaller Footprint** | App size reduced from 34MB to 28MB — same great features, better performance. |
+| 🔓 **Now Open Source** | The app's source code is now open source, so anyone can view and modify its files. |
 
 > **📣 Roadmap note**
 > The current interface and configuration stay stable through the **v2.x** series. Starting with **v3.0**, AutoClicker moves to a redesigned experience with integrated AI features.
