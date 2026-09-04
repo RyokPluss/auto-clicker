@@ -1,0 +1,7 @@
+# Build-time only - not needed to run the app from source, only to
+# produce dist\AutoClicker.exe via AutoClicker.windows.build.ps1.
+# (Replaces the old implicit "pip install pyinstaller".)
+
+nuitka>=2.4
+ordered-set   # optional, but speeds up Nuitka's own bookkeeping
+zstandard     # optional, gives --onefile a better compression ratio
