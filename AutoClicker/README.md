@@ -7,9 +7,9 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/UI-PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red?style=flat-square)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)
 
-**Publisher:** ToshiroSky &nbsp;•&nbsp; **All rights reserved.**
+**Publisher:** ToshiroSky &nbsp;•&nbsp; **Licensed under GPL-3.0**
 
 </div>
 
@@ -111,6 +111,16 @@ This produces `dist\AutoClicker.exe`. See the script's own header comment for wh
 ## 📝 Notes on this layout
 
 This is a reorganized version of the original flat-file project (all modules used to sit directly at the project root). The reorganization only moved files and updated import paths — no application logic was changed. If you're diffing against the original: `auto_clicker_app.py` became `app/main_window.py`, and its `if __name__ == "__main__":` block moved out into the new top-level `main.py`.
+
+---
+
+## 📜 License
+
+This project is licensed under the **GNU General Public License v3.0 (or later)**.
+That means you're free to use, study, modify, and redistribute it — including
+commercially — as long as any distributed version (modified or not) stays
+licensed under GPL-3.0 and comes with its source code. See [LICENSE](LICENSE)
+for the full text.
 
 ---
 
