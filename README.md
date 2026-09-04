@@ -145,9 +145,11 @@ Found a bug or have a feature request? Please [open an issue](../../issues) desc
 
 ## 📄 License
 
-This project is proprietary software — see the [LICENSE](LICENSE) file for full terms.
-
-**In short:** you may download and use the app, but you may **not** modify it, claim ownership of it, or redistribute it as your own without prior written permission from the publisher.
+This project is licensed under the **GNU General Public License v3.0 (or later)**.
+That means you're free to use, study, modify, and redistribute it — including
+commercially — as long as any distributed version (modified or not) stays
+licensed under GPL-3.0 and comes with its source code. See [LICENSE](LICENSE)
+for the full text.
 
 > ⚠️ **Warning**
 > Auto-clicking may violate the terms of service of some games, applications, or platforms. Use responsibly and at your own risk.
