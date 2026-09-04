@@ -6,7 +6,7 @@
 
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
-  <img alt="release" src="https://img.shields.io/badge/release-v1.2.0-green">
+  <img alt="release" src="https://img.shields.io/badge/release-v2.0.0-green">
 <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-blue">
 </p>
 
@@ -58,7 +58,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 | Metric | Detail |
 |---|---|
-| 🪶 Lightweight | ~34 MB — no background services beyond the app itself |
+| 🪶 Lightweight | ~28 MB — no background services beyond the app itself |
 | ⚡ Sub-millisecond accuracy | Precision timing keeps click intervals tight, even at high frequency |
 | 🚀 2x faster response | Doubled click and input response speed over v1.0.0 |
 | 🔋 Near-zero resource usage | Minimal CPU and memory footprint, even during long sessions |
@@ -71,7 +71,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 <br>
 
-## 🆕 What's New in v1.2.0
+## 🆕 What's New in v2.0.0
 
 | Update | Details |
 |---|---|
