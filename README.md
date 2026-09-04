@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
   <img alt="release" src="https://img.shields.io/badge/release-v1.2.0-green">
-  <img alt="license" src="https://img.shields.io/badge/license-GPL-3.0-blue">
+<img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-blue">
 </p>
 
   <br>
