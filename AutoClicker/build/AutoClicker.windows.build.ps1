@@ -6,13 +6,6 @@ All rights reserved.
 <#
 AutoClicker.windows.build.ps1
 
-Windows-only Nuitka build script. Replaces AutoClicker.windows.spec
-(PyInstaller) with an equivalent Nuitka --onefile build that aims for
-the same trimmed-down bundle: only the PyQt6 submodules this app
-actually imports (QtCore/QtGui/QtWidgets), only the Qt plugin
-categories it actually needs (platform integration + native Windows
-styling), and no Qt translation files.
-
 WHY NUITKA INSTEAD OF PYINSTALLER
 ----------------------------------
 PyInstaller ships bundled bytecode inside a Python interpreter it
