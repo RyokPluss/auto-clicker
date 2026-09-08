@@ -7,7 +7,7 @@
 <p align="center">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows-blue">
   <img alt="release" src="https://img.shields.io/badge/release-v2.0.0-green">
-<img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-blue">
+  <img alt="license" src="https://img.shields.io/badge/license-GPL--3.0-blue">
 </p>
 
   <br>
@@ -20,9 +20,10 @@
 <p align="center">
   <a href="#-features">Features</a> •
   <a href="#-at-a-glance">At a Glance</a> •
+  <a href="#-security-notice">Security Notice</a> •
   <a href="#-getting-started">Getting Started</a> •
   <a href="#-supported-platforms--versions">Platforms</a> •
-  <a href="#-whats-new-in-v120">Changelog</a> •
+  <a href="#-whats-new-in-v200">Changelog</a> •
   <a href="#-feedback--issues">Feedback</a>
 </p>
 
@@ -33,6 +34,19 @@
 **AutoClicker** is a lightweight Windows app for automating mouse clicks with precise, reliable timing. It has a clean, no-frills interface built for repetitive-click workflows — testing, gaming, form filling, or anything where clicks need to fire on a schedule instead of by hand.
 
 It ships ready to run, with a global hotkey to start and stop it from anywhere and a system tray presence that keeps it out of your way.
+
+<br>
+
+## 🔐 Security Notice
+
+> **⚠️ Please upgrade to v2.0.0 or later.**
+> Versions prior to v2.0.0 were packaged with **PyInstaller**. From **v2.0.0 onward, AutoClicker is compiled with Nuitka**, which produces a genuinely compiled binary rather than a bundled interpreter + bytecode archive. In practice this means:
+> - **Fewer false-positive AV flags** — PyInstaller's bundling pattern is commonly (and often incorrectly) flagged by antivirus engines; Nuitka's compiled output is far less prone to this.
+> - **Harder to tamper with or unpack** — there's no easily extractable `.pyc`/bytecode payload sitting inside the executable.
+> - **Faster startup and lower overhead**, since there's no interpreter bootstrap step.
+> - **Signed, verified releases** going forward (see [At a Glance](#-at-a-glance)).
+>
+> If you're running a v1.x build, grab the latest release from the [Releases](../../releases) page — older PyInstaller builds are no longer maintained and should be considered legacy/unsupported.
 
 <br>
 
@@ -49,7 +63,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 | 🎬 **Record & Playback** | Record a sequence of actions and replay it with precise accuracy |
 | 🪶 **Ultra-light footprint** | Near-zero CPU and memory usage while running |
 | ⚡ **Faster click response** | Tighter, more responsive click execution than earlier versions |
-| 🔒 **Hardened security & privacy** | Strengthened protocols for better data protection |
+| 🔒 **Hardened security & privacy** | Compiled with Nuitka (v2.0.0+) for stronger tamper resistance and fewer AV false positives |
 | 🧪 **Reliability tested** | Core click logic and settings behavior covered by an internal test suite |
 
 <br>
@@ -63,6 +77,7 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 | 🚀 2x faster response | Doubled click and input response speed over v1.0.0 |
 | 🔋 Near-zero resource usage | Minimal CPU and memory footprint, even during long sessions |
 | 🔐 Signed & verified releases | Every release is signed to protect against tampering |
+| 🛡️ Compiled build (v2.0+) | Built with Nuitka instead of PyInstaller — recommended over legacy builds |
 
 <div align="center">
   <br>
@@ -75,11 +90,12 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 | Update | Details |
 |---|---|
-| ⚡ **Faster Record & Playback** | Fixed the slowness issue — record & playback now runs smoothly and with full precision. |
-| 🛠️ **Core Fixes** | Resolved bugs in the core files that were occasionally causing random slowdowns and crashes. |
-| 🏗️ **Infrastructure Overhaul** | Improved and restructured the app's underlying infrastructure. |
-| 📦 **Smaller Footprint** | App size reduced from 34MB to 28MB — same great features, better performance. |
-| 🔓 **Now Open Source** | The app's source code is now open source, so anyone can view and modify its files. |
+| 🛡️ **Nuitka compilation** | Rebuilt from PyInstaller to Nuitka — a real compiled executable, more resistant to tampering and far less likely to trip antivirus heuristics |
+| ⚡ **Faster Record & Playback** | Fixed the slowness issue — record & playback now runs smoothly and with full precision |
+| 🛠️ **Core Fixes** | Resolved bugs in the core files that were occasionally causing random slowdowns and crashes |
+| 🏗️ **Infrastructure Overhaul** | Improved and restructured the app's underlying infrastructure |
+| 📦 **Smaller Footprint** | App size reduced from 34MB to 28MB — same great features, better performance |
+| 🔓 **Now Open Source** | The app's source code is now open source, so anyone can view and modify its files |
 
 > **📣 Roadmap note**
 > The current interface and configuration stay stable through the **v2.x** series. Starting with **v3.0**, AutoClicker moves to a redesigned experience with integrated AI features.
@@ -91,6 +107,8 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 </div>
 
 <p align="center"><sub><b>Status legend:</b> ✅ Current &nbsp;·&nbsp; ⚫ Legacy (critical fixes only) &nbsp;·&nbsp; 🟡 End of Support &nbsp;·&nbsp; 🔴 End of Life</sub></p>
+
+<p align="center"><sub><b>Build note:</b> v2.0.0 and later are built with <b>Nuitka</b>. Versions before v2.0.0 were built with <b>PyInstaller</b> and are no longer recommended — please upgrade.</sub></p>
 
 <br>
 
@@ -110,9 +128,9 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 ### Download
 
-Grab the latest release from the [Releases](../../releases) page and run the Windows installer/executable. No additional setup, runtimes, or dependencies are required — just download and launch.
+Grab the **latest release (v2.0.0 or later)** from the [Releases](../../releases) page and run the Windows installer/executable. No additional setup, runtimes, or dependencies are required — just download and launch.
 
-> **Note:** Auto-updates have been removed — check the Releases page periodically for new versions.
+> **Note:** Auto-updates have been removed — check the Releases page periodically for new versions. If you're currently on a v1.x (PyInstaller-built) release, upgrading is strongly recommended — see the [Security Notice](#-security-notice) above.
 
 ### Usage
 
@@ -130,11 +148,12 @@ Grab the latest release from the [Releases](../../releases) page and run the Win
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="PyQt6" src="https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white">
+  <img alt="Nuitka" src="https://img.shields.io/badge/Nuitka-fed700?style=flat-square&logoColor=black">
 </p>
 
 - [Python](https://www.python.org/)
 - [PyQt6](https://pypi.org/project/PyQt6/)
-- Nuitka
+- [Nuitka](https://nuitka.net/) — used from v2.0.0 onward in place of PyInstaller
 
 <br>
 
@@ -146,7 +165,7 @@ Found a bug or have a feature request? Please [open an issue](../../issues) desc
 
 ## 📄 License
 
-This project is licensed under the **GNU General Public License v3.0*.
+This project is licensed under the **GNU General Public License v3.0**.
 That means you're free to use, study, modify, and redistribute it — including
 commercially — as long as any distributed version (modified or not) stays
 licensed under GPL-3.0 and comes with its source code. See [LICENSE](LICENSE)
