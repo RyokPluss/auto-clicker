@@ -87,14 +87,11 @@ It ships ready to run, with a global hotkey to start and stop it from anywhere a
 
 ## 🔐 Security Notice
 
-> **⚠️ Please upgrade to v2.0.0 or later.**
-> Versions prior to v2.0.0 were packaged with **PyInstaller**. From **v2.0.0 onward, AutoClicker is compiled with Nuitka**, which produces a genuinely compiled binary rather than a bundled interpreter + bytecode archive. In practice this means:
-> - **Harder to tamper with or unpack** — there's no easily extractable `.pyc`/bytecode payload sitting inside the executable.
-> - **Faster startup and lower overhead**, since there's no interpreter bootstrap step.
-> - **Signed, verified releases** going forward (see [At a Glance](#-at-a-glance)).
->
-> If you're running a v1.x build, grab the latest release from the [Releases](../../releases) page — older PyInstaller builds are no longer maintained and should be considered legacy/unsupported.
-
+ **⚠️ Please upgrade to v2.0.0 or later.**
+ Versions prior to v2.0.0 were packaged with **PyInstaller**. From **v2.0.0 onward, AutoClicker is compiled with Nuitka**, which produces a genuinely compiled binary rather than a bundled interpreter + bytecode archive. In practice this means:
+ - **Harder to tamper with or unpack** — there's no easily extractable `.pyc`/bytecode payload sitting inside the executable.
+ - **Faster startup and lower overhead**, since there's no interpreter bootstrap step.
+ - **Signed, verified releases** going forward (see [At a Glance](#-at-a-glance)).
 
 > **📣 Roadmap note**
 > The current interface and configuration stay stable through the **v2.x** series. Starting with **v3.0**, AutoClicker moves to a redesigned experience with integrated AI features.
