@@ -116,7 +116,7 @@ This is a reorganized version of the original flat-file project (all modules use
 
 ## 📜 License
 
-This project is licensed under the **GNU General Public License v3.0 (or later)**.
+This project is licensed under the **GNU General Public License v3.0**.
 That means you're free to use, study, modify, and redistribute it — including
 commercially — as long as any distributed version (modified or not) stays
 licensed under GPL-3.0 and comes with its source code. See [LICENSE](LICENSE)
