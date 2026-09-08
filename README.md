@@ -134,6 +134,7 @@ Grab the latest release from the [Releases](../../releases) page and run the Win
 
 - [Python](https://www.python.org/)
 - [PyQt6](https://pypi.org/project/PyQt6/)
+- Nuitka
 
 <br>
 
